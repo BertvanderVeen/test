@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-30T18:29:28.080078+00:00",
+  "last_updated": "2026-12-02T01:21:35.605225+00:00",
   "stats": {
-    "total": 6,
+    "total": 8,
     "permanent": 1,
-    "postdoc": 1
+    "postdoc": 3
   },
   "jobs": [
     {
@@ -22,25 +22,61 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-11-30T18:30:45.686735+00:00"
+      "fetched_at": "2026-12-02T01:23:06.026421+00:00"
     },
     {
-      "id": "2a74198a955fbeac",
-      "title": "1352 Postdoctoral position in marine ecological modelling",
-      "institution": "Institute",
+      "id": "1195ac1ecc4f9db4",
+      "title": "Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking",
+      "institution": "Universitetet",
       "location": "Norway",
       "country": "norway",
-      "inst_type": "institute",
-      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/311024",
+      "inst_type": "university",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/312463",
       "deadline": null,
       "type": "postdoc",
-      "description": "Havforskningsinstituttet 1352 Postdoctoral position in marine ecological modelling The Institute of Marine Research (IMR) offers a 3-year postdoctoral position as part of the MORSE (“Models supporting practical restoration ... His Heltid 30.11.2026",
+      "description": "Universitetet i Oslo Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking We invite applications for a Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking, available at the ... Oslo Heltid 22.01.2027",
       "source": "jobbnorge.no",
       "aggregator": false,
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-11-30T18:29:51.704357+00:00"
+      "fetched_at": "2026-12-02T01:21:59.712065+00:00"
+    },
+    {
+      "id": "c8989bdb9fb04ddb",
+      "title": "Norwegianversion of this page",
+      "institution": "University of Oslo",
+      "location": "Oslo",
+      "country": "norway",
+      "inst_type": "university",
+      "url": "https://www.uio.no/om/ledige-stillinger/sist-utlyste.html",
+      "deadline": "January 22, 2027",
+      "type": "postdoc",
+      "description": "Norwegian version of this page Recently announced vacancies Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking Dec. 1, 2026 Department: Department of Informatics Faculty: The Faculty of Mathematics and Natural Sciences Languages: English Deadline: Friday, January 22, 2027 Researcher in Molecular Cell Biology SKO 1109 Nov. 30, 2026 Department: Institute of Clinical Medicine (Klinmed) Faculty: Faculty of Medicine Languages: English Deadline: Monday, December 21, 2026 Doctoral Research Fellowships in Media and Communication Nov. 27, 2026 Department: Department of Media and Communication Faculty: Faculty of Humanities Languages: English Deadline: Friday, Januar",
+      "source": "uio.no",
+      "aggregator": false,
+      "stats_highlight": false,
+      "relevant": true,
+      "relevance_score": 1,
+      "fetched_at": "2026-12-02T01:23:24.943022+00:00"
+    },
+    {
+      "id": "6363653b13f3d800",
+      "title": "Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking",
+      "institution": "University of Oslo",
+      "location": "Oslo",
+      "country": "norway",
+      "inst_type": "university",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312463/postdoctoral-research-fellow-position-in-digital-dependencies-and-ecological-thinking",
+      "deadline": "January 22, 2027",
+      "type": "postdoc",
+      "description": "Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking Dec. 1, 2026 Department: Department of Informatics Faculty: The Faculty of Mathematics and Natural Sciences Languages: English Deadline: Friday, January 22, 2027",
+      "source": "uio.no",
+      "aggregator": false,
+      "stats_highlight": false,
+      "relevant": true,
+      "relevance_score": 1,
+      "fetched_at": "2026-12-02T01:23:24.943094+00:00"
     },
     {
       "id": "749a11505e7ccfe3",
@@ -58,7 +94,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-11-30T18:30:45.686898+00:00"
+      "fetched_at": "2026-12-02T01:23:06.026515+00:00"
     },
     {
       "id": "046daf5b777b2345",
@@ -76,7 +112,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-11-30T18:30:45.687039+00:00"
+      "fetched_at": "2026-12-02T01:23:06.026584+00:00"
     },
     {
       "id": "0b7425006b1c667c",
@@ -94,7 +130,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-11-30T18:31:18.134864+00:00"
+      "fetched_at": "2026-12-02T01:23:38.510546+00:00"
     },
     {
       "id": "27d818f09c480290",
@@ -112,7 +148,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-11-30T18:31:18.134944+00:00"
+      "fetched_at": "2026-12-02T01:23:38.510588+00:00"
     }
   ]
 }
