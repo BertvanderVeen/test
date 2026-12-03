@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T01:21:35.605225+00:00",
+  "last_updated": "2026-12-03T06:21:41.406351+00:00",
   "stats": {
     "total": 8,
     "permanent": 1,
@@ -22,7 +22,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-02T01:23:06.026421+00:00"
+      "fetched_at": "2026-12-03T06:22:58.494942+00:00"
     },
     {
       "id": "1195ac1ecc4f9db4",
@@ -40,7 +40,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-02T01:21:59.712065+00:00"
+      "fetched_at": "2026-12-03T06:22:05.056613+00:00"
     },
     {
       "id": "c8989bdb9fb04ddb",
@@ -50,15 +50,15 @@
       "country": "norway",
       "inst_type": "university",
       "url": "https://www.uio.no/om/ledige-stillinger/sist-utlyste.html",
-      "deadline": "January 22, 2027",
+      "deadline": "December 23, 2026",
       "type": "postdoc",
-      "description": "Norwegian version of this page Recently announced vacancies Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking Dec. 1, 2026 Department: Department of Informatics Faculty: The Faculty of Mathematics and Natural Sciences Languages: English Deadline: Friday, January 22, 2027 Researcher in Molecular Cell Biology SKO 1109 Nov. 30, 2026 Department: Institute of Clinical Medicine (Klinmed) Faculty: Faculty of Medicine Languages: English Deadline: Monday, December 21, 2026 Doctoral Research Fellowships in Media and Communication Nov. 27, 2026 Department: Department of Media and Communication Faculty: Faculty of Humanities Languages: English Deadline: Friday, Januar",
+      "description": "Norwegian version of this page Recently announced vacancies Postdoctoral Research Fellow in Surface Science Dec. 2, 2026 Department: Department of Chemistry Faculty: The Faculty of Mathematics and Natural Sciences Languages: English Deadline: Wednesday, December 23, 2026 Principal Engineer in Brain Fluid Research Dec. 2, 2026 Department: Institute of Clinical Medicine (Klinmed) Faculty: Faculty of Medicine Languages: English Deadline: Wednesday, December 16, 2026 Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking Dec. 1, 2026 Department: Department of Informatics Faculty: The Faculty of Mathematics and Natural Sciences Languages: English Deadline: Friday, J",
       "source": "uio.no",
       "aggregator": false,
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-02T01:23:24.943022+00:00"
+      "fetched_at": "2026-12-03T06:23:17.190603+00:00"
     },
     {
       "id": "6363653b13f3d800",
@@ -76,7 +76,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-02T01:23:24.943094+00:00"
+      "fetched_at": "2026-12-03T06:23:17.190854+00:00"
     },
     {
       "id": "749a11505e7ccfe3",
@@ -94,7 +94,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-02T01:23:06.026515+00:00"
+      "fetched_at": "2026-12-03T06:22:58.495068+00:00"
     },
     {
       "id": "046daf5b777b2345",
@@ -112,7 +112,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-02T01:23:06.026584+00:00"
+      "fetched_at": "2026-12-03T06:22:58.495169+00:00"
     },
     {
       "id": "0b7425006b1c667c",
@@ -130,7 +130,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-02T01:23:38.510546+00:00"
+      "fetched_at": "2026-12-03T06:23:32.741894+00:00"
     },
     {
       "id": "27d818f09c480290",
@@ -148,7 +148,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-02T01:23:38.510588+00:00"
+      "fetched_at": "2026-12-03T06:23:32.741955+00:00"
     }
   ]
 }
