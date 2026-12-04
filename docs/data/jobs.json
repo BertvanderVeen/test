@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-03T06:21:41.406351+00:00",
+  "last_updated": "2026-12-04T14:23:23.969528+00:00",
   "stats": {
     "total": 8,
     "permanent": 1,
-    "postdoc": 3
+    "postdoc": 2
   },
   "jobs": [
     {
@@ -22,7 +22,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-03T06:22:58.494942+00:00"
+      "fetched_at": "2026-12-04T14:24:41.774707+00:00"
     },
     {
       "id": "1195ac1ecc4f9db4",
@@ -40,25 +40,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-03T06:22:05.056613+00:00"
-    },
-    {
-      "id": "c8989bdb9fb04ddb",
-      "title": "Norwegianversion of this page",
-      "institution": "University of Oslo",
-      "location": "Oslo",
-      "country": "norway",
-      "inst_type": "university",
-      "url": "https://www.uio.no/om/ledige-stillinger/sist-utlyste.html",
-      "deadline": "December 23, 2026",
-      "type": "postdoc",
-      "description": "Norwegian version of this page Recently announced vacancies Postdoctoral Research Fellow in Surface Science Dec. 2, 2026 Department: Department of Chemistry Faculty: The Faculty of Mathematics and Natural Sciences Languages: English Deadline: Wednesday, December 23, 2026 Principal Engineer in Brain Fluid Research Dec. 2, 2026 Department: Institute of Clinical Medicine (Klinmed) Faculty: Faculty of Medicine Languages: English Deadline: Wednesday, December 16, 2026 Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking Dec. 1, 2026 Department: Department of Informatics Faculty: The Faculty of Mathematics and Natural Sciences Languages: English Deadline: Friday, J",
-      "source": "uio.no",
-      "aggregator": false,
-      "stats_highlight": false,
-      "relevant": true,
-      "relevance_score": 1,
-      "fetched_at": "2026-12-03T06:23:17.190603+00:00"
+      "fetched_at": "2026-12-04T14:23:48.872605+00:00"
     },
     {
       "id": "6363653b13f3d800",
@@ -76,7 +58,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-03T06:23:17.190854+00:00"
+      "fetched_at": "2026-12-04T14:25:00.545029+00:00"
     },
     {
       "id": "749a11505e7ccfe3",
@@ -94,7 +76,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-03T06:22:58.495068+00:00"
+      "fetched_at": "2026-12-04T14:24:41.774881+00:00"
     },
     {
       "id": "046daf5b777b2345",
@@ -112,7 +94,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-03T06:22:58.495169+00:00"
+      "fetched_at": "2026-12-04T14:24:41.775028+00:00"
     },
     {
       "id": "0b7425006b1c667c",
@@ -130,7 +112,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-03T06:23:32.741894+00:00"
+      "fetched_at": "2026-12-04T14:25:14.521400+00:00"
     },
     {
       "id": "27d818f09c480290",
@@ -148,7 +130,25 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-03T06:23:32.741955+00:00"
+      "fetched_at": "2026-12-04T14:25:14.521475+00:00"
+    },
+    {
+      "id": "28c34b8f15196f91",
+      "title": "Doktorand i biologi",
+      "institution": "Lund University",
+      "location": "Lund",
+      "country": "sweden",
+      "inst_type": "university",
+      "url": "https://lu.varbi.com/en/what:job/jobID:997435/",
+      "deadline": "Fri, 04 Dec 2026 00:00:00 +0100",
+      "type": "unknown",
+      "description": "Beskrivning av verksamheten Forskningen bedrivs vid Biologiska institutionen, avdelningen för Funktionell ekologi, där en forskargrupp med inriktning på tumlares ekologi utgör den närmaste vetenskapliga miljön. Avdelningen omfattar cirka 65 medarbetare med bred och varierad kompetens inom ett stort antal forskningsområden. Den internationella forskningsgruppen, som består av den huvudsakliga handledargruppen vid Lunds universitet samt samarbetspartner från bland annat Århus universitet och St Andrews Universitet, omfattar ett tiotal forskare med specialisering inom marina däggdjurs ekologi, beteende, fysiologi, bioakustik, övervakning och bevarande, med särskilt fokus på tumlare. Doktorandan",
+      "source": "lu.se",
+      "aggregator": false,
+      "stats_highlight": false,
+      "relevant": true,
+      "relevance_score": 1,
+      "fetched_at": "2026-12-04T14:25:40.828945+00:00"
     }
   ]
 }
