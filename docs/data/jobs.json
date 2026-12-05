@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-04T14:23:23.969528+00:00",
+  "last_updated": "2026-12-05T15:16:12.811546+00:00",
   "stats": {
-    "total": 8,
+    "total": 7,
     "permanent": 1,
     "postdoc": 2
   },
@@ -22,7 +22,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-04T14:24:41.774707+00:00"
+      "fetched_at": "2026-12-05T15:17:30.313254+00:00"
     },
     {
       "id": "1195ac1ecc4f9db4",
@@ -40,7 +40,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-04T14:23:48.872605+00:00"
+      "fetched_at": "2026-12-05T15:16:36.665799+00:00"
     },
     {
       "id": "6363653b13f3d800",
@@ -58,7 +58,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-04T14:25:00.545029+00:00"
+      "fetched_at": "2026-12-05T15:17:49.133093+00:00"
     },
     {
       "id": "749a11505e7ccfe3",
@@ -76,7 +76,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-04T14:24:41.774881+00:00"
+      "fetched_at": "2026-12-05T15:17:30.313384+00:00"
     },
     {
       "id": "046daf5b777b2345",
@@ -94,7 +94,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-04T14:24:41.775028+00:00"
+      "fetched_at": "2026-12-05T15:17:30.313496+00:00"
     },
     {
       "id": "0b7425006b1c667c",
@@ -112,7 +112,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-04T14:25:14.521400+00:00"
+      "fetched_at": "2026-12-05T15:18:04.515892+00:00"
     },
     {
       "id": "27d818f09c480290",
@@ -130,25 +130,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-04T14:25:14.521475+00:00"
-    },
-    {
-      "id": "28c34b8f15196f91",
-      "title": "Doktorand i biologi",
-      "institution": "Lund University",
-      "location": "Lund",
-      "country": "sweden",
-      "inst_type": "university",
-      "url": "https://lu.varbi.com/en/what:job/jobID:997435/",
-      "deadline": "Fri, 04 Dec 2026 00:00:00 +0100",
-      "type": "unknown",
-      "description": "Beskrivning av verksamheten Forskningen bedrivs vid Biologiska institutionen, avdelningen för Funktionell ekologi, där en forskargrupp med inriktning på tumlares ekologi utgör den närmaste vetenskapliga miljön. Avdelningen omfattar cirka 65 medarbetare med bred och varierad kompetens inom ett stort antal forskningsområden. Den internationella forskningsgruppen, som består av den huvudsakliga handledargruppen vid Lunds universitet samt samarbetspartner från bland annat Århus universitet och St Andrews Universitet, omfattar ett tiotal forskare med specialisering inom marina däggdjurs ekologi, beteende, fysiologi, bioakustik, övervakning och bevarande, med särskilt fokus på tumlare. Doktorandan",
-      "source": "lu.se",
-      "aggregator": false,
-      "stats_highlight": false,
-      "relevant": true,
-      "relevance_score": 1,
-      "fetched_at": "2026-12-04T14:25:40.828945+00:00"
+      "fetched_at": "2026-12-05T15:18:04.515947+00:00"
     }
   ]
 }
