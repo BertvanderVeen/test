@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-06T15:18:14.795421+00:00",
+  "last_updated": "2026-12-07T18:35:06.960317+00:00",
   "stats": {
-    "total": 7,
+    "total": 5,
     "permanent": 1,
     "postdoc": 2
   },
@@ -22,7 +22,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-06T15:19:30.222147+00:00"
+      "fetched_at": "2026-12-07T18:36:24.013167+00:00"
     },
     {
       "id": "1195ac1ecc4f9db4",
@@ -40,7 +40,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-06T15:18:37.156364+00:00"
+      "fetched_at": "2026-12-07T18:35:30.399208+00:00"
     },
     {
       "id": "6363653b13f3d800",
@@ -58,79 +58,43 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-06T15:19:48.928359+00:00"
+      "fetched_at": "2026-12-07T18:36:43.555960+00:00"
     },
     {
-      "id": "749a11505e7ccfe3",
-      "title": "Prodekan for utdanning",
-      "institution": "Universitetet",
-      "location": "Norway",
-      "country": "norway",
+      "id": "aa2bb9cfc92da142",
+      "title": "Dubbel doktorsexamen i artbildningsgenomik",
+      "institution": "Uppsala University",
+      "location": "Uppsala",
+      "country": "sweden",
       "inst_type": "university",
-      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/290423",
-      "deadline": null,
+      "url": "https://uu.varbi.com/en/what:job/jobID:998038/",
+      "deadline": "Mon, 07 Dec 2026 00:00:00 +0100",
       "type": "unknown",
-      "description": "Universitetet i Innlandet Prodekan for utdanning Fakultet for anvendt økologi, landbruksfag og bioteknologi søker prodekan for utdanning. ... Hamar Heltid 06.12.2026",
-      "source": "jobbnorge.no",
+      "description": "Doktorandtjänst med fokus på olika mutationstypers roll i divergensprocessen av två sångfågelgenom och evolution av genreglering under artbildning. Beskrivning av doktorandprojektet Att förstå hur reproduktiva barriärer uppstår mellan arter som håller på att bildas är avgörande för att kunna förstå hur nya arter uppkommer och hur den biologiska mångfalden på jorden skapas. Artbildning är därmed en central evolutionär process, och i ljuset av nutida klimatförändringar samt den förlust av biologisk mångfald som orsakas av människan, har forskning om artbildning blivit än viktigare. Reproduktiva barriärer kan uppstå till följd av art-specifik anpassning av ekologiska egenskaper eller parningspr",
+      "source": "uu.se",
       "aggregator": false,
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-06T15:19:30.222274+00:00"
+      "fetched_at": "2026-12-07T18:37:20.232009+00:00"
     },
     {
-      "id": "046daf5b777b2345",
-      "title": "Prodekan for forskning",
-      "institution": "Universitetet",
-      "location": "Norway",
-      "country": "norway",
+      "id": "9fbef067a8e5762d",
+      "title": "Forskningssamordnare till EAT-Lancet-kommissionens sekretariat",
+      "institution": "Stockholm University",
+      "location": "Stockholm",
+      "country": "sweden",
       "inst_type": "university",
-      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/290425",
-      "deadline": null,
+      "url": "https://su.varbi.com/en/what:job/jobID:997880/",
+      "deadline": "Mon, 07 Dec 2026 00:00:00 +0100",
       "type": "unknown",
-      "description": "Universitetet i Innlandet Prodekan for forskning Fakultet for anvendt økologi, landbruksfag og bioteknologi søker prodekan for forskning. ... Hamar Heltid 06.12.2026",
-      "source": "jobbnorge.no",
+      "description": "Stockholm Resilience Centre (SRC) är ett forskningscenter för resiliens och hållbar utveckling vid Stockholms universitet. Centret främjar den vetenskapliga förståelsen för komplexa, dynamiska samspel mellan människa och natur i biosfären; utbildar nästa generation av forskare och ledare inom hållbar utveckling; och samarbetar med förändringsaktörer som delar vår vision. Centret är ett gemensamt initiativ från Stockholms universitet och Beijerinstitutet för ekologisk ekonomi vid Kungliga Vetenskapsakademin. SRC har cirka 165 medarbetare. Mer information om oss finns på: Stockholms Resilienscentrum (SRC) Projektbeskrivning Stockholm Resilience Centre inrättar sekretariatet för nästa EAT-Lance",
+      "source": "su.se",
       "aggregator": false,
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-06T15:19:30.222385+00:00"
-    },
-    {
-      "id": "0b7425006b1c667c",
-      "title": "Prodekan for forskning",
-      "institution": "INN University",
-      "location": "Innlandet",
-      "country": "norway",
-      "inst_type": "university",
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/290425/prodekan-for-forskning",
-      "deadline": null,
-      "type": "unknown",
-      "description": "Prodekan for forskning Prodekan for forskning - Fakultet for anvendt økologi, landbruksfag og bioteknologi",
-      "source": "inn.no",
-      "aggregator": false,
-      "stats_highlight": false,
-      "relevant": true,
-      "relevance_score": 1,
-      "fetched_at": "2026-12-06T15:20:02.442401+00:00"
-    },
-    {
-      "id": "27d818f09c480290",
-      "title": "Prodekan for utdanning",
-      "institution": "INN University",
-      "location": "Innlandet",
-      "country": "norway",
-      "inst_type": "university",
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/290423/prodekan-for-utdanning",
-      "deadline": null,
-      "type": "unknown",
-      "description": "Prodekan for utdanning Prodekan for utdanning - Fakultet for anvendt økologi, landbruksfag og bioteknologi",
-      "source": "inn.no",
-      "aggregator": false,
-      "stats_highlight": false,
-      "relevant": true,
-      "relevance_score": 1,
-      "fetched_at": "2026-12-06T15:20:02.442458+00:00"
+      "fetched_at": "2026-12-07T18:37:22.796742+00:00"
     }
   ]
 }
