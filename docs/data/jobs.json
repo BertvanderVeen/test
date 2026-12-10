@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-09T20:01:42.953682+00:00",
+  "last_updated": "2026-12-10T21:59:54.264038+00:00",
   "stats": {
-    "total": 5,
+    "total": 6,
     "permanent": 1,
     "postdoc": 2
   },
@@ -22,7 +22,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-09T20:03:03.247131+00:00"
+      "fetched_at": "2026-12-10T22:01:09.957966+00:00"
     },
     {
       "id": "1195ac1ecc4f9db4",
@@ -40,7 +40,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-09T20:02:08.945663+00:00"
+      "fetched_at": "2026-12-10T22:00:16.887220+00:00"
     },
     {
       "id": "6363653b13f3d800",
@@ -58,7 +58,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-09T20:03:22.019969+00:00"
+      "fetched_at": "2026-12-10T22:01:29.164838+00:00"
     },
     {
       "id": "304f998d8cb35317",
@@ -76,7 +76,7 @@
       "stats_highlight": true,
       "relevant": true,
       "relevance_score": 10,
-      "fetched_at": "2026-12-09T20:03:22.019585+00:00"
+      "fetched_at": "2026-12-10T22:01:29.164440+00:00"
     },
     {
       "id": "82db7c2b26241eba",
@@ -94,7 +94,25 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-09T20:03:31.335306+00:00"
+      "fetched_at": "2026-12-10T22:01:37.068188+00:00"
+    },
+    {
+      "id": "3a4fa48bf5673ca8",
+      "title": "Projektassistent i limnologi",
+      "institution": "Uppsala University",
+      "location": "Uppsala",
+      "country": "sweden",
+      "inst_type": "university",
+      "url": "https://uu.varbi.com/en/what:job/jobID:997203/",
+      "deadline": "Thu, 10 Dec 2026 00:00:00 +0100",
+      "type": "unknown",
+      "description": "Institutionen för ekologi och genetik är en internationell miljö med personal och studenter från hela världen. Vår forskning omfattar allt från evolutionär ekologi och genetik till studier av ekosystem. Se vidare www.ieg.uu.se. Erkenlaboratoriet är en fältstation som grundades på 1940-talet för forskare och studenter vid Uppsala universitet som studerar limnologi (läran om inlandsvatten). Fältstationen har idag ett omfattande miljöövervakningsprogram och tar emot forskare från hela världen inom olika områden av naturvetenskap. Cirka nio personer arbetar för närvarande vid stationen. Fältstationen har ett ackrediterat laboratorium för analys av vatten- och sedimentprover samt enkla gästboende",
+      "source": "uu.se",
+      "aggregator": false,
+      "stats_highlight": false,
+      "relevant": true,
+      "relevance_score": 1,
+      "fetched_at": "2026-12-10T22:02:01.347366+00:00"
     }
   ]
 }
