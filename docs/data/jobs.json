@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-10T21:59:54.264038+00:00",
+  "last_updated": "2026-12-11T22:56:28.653607+00:00",
   "stats": {
-    "total": 6,
+    "total": 7,
     "permanent": 1,
-    "postdoc": 2
+    "postdoc": 4
   },
   "jobs": [
     {
@@ -22,7 +22,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-10T22:01:09.957966+00:00"
+      "fetched_at": "2026-12-11T22:57:43.650882+00:00"
     },
     {
       "id": "1195ac1ecc4f9db4",
@@ -40,7 +40,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-10T22:00:16.887220+00:00"
+      "fetched_at": "2026-12-11T22:56:50.917078+00:00"
     },
     {
       "id": "6363653b13f3d800",
@@ -58,7 +58,43 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-10T22:01:29.164838+00:00"
+      "fetched_at": "2026-12-11T22:58:01.949626+00:00"
+    },
+    {
+      "id": "12373f3f09d393a5",
+      "title": "Laboratorieassistent i paleogenomik",
+      "institution": "Stockholm University",
+      "location": "Stockholm",
+      "country": "sweden",
+      "inst_type": "university",
+      "url": "https://su.varbi.com/en/what:job/jobID:999662/",
+      "deadline": "Fri, 11 Dec 2026 00:00:00 +0100",
+      "type": "postdoc",
+      "description": "Zoologiska institutionen är en av institutionerna vid Naturvetenskapliga fakulteten vid Stockholms universitet och har cirka 50 anställda och 40 doktorander. Zoologiska institutionen är en vital och internationell miljö för forskning och utbildning. Framstående forskning bedrivs inom en rad olika ämnen, inklusive beteende, bevarande, ekologi, evolution och genomik. Anställningen är placerad vid Centrum för paleogenetik (CPG), ett forskningscentrum med världsledande faciliteter och expertis för att generera och analysera förhistoriska DNA-data. CPG består av sju forskningsgrupper och cirka 45 doktorander, postdoktorer och anställda, och finansieras gemensamt av Naturhistoriska riksmuseet samt",
+      "source": "su.se",
+      "aggregator": false,
+      "stats_highlight": false,
+      "relevant": true,
+      "relevance_score": 1,
+      "fetched_at": "2026-12-11T22:58:33.617657+00:00"
+    },
+    {
+      "id": "aa732b6c657ae37b",
+      "title": "Forskare i paleogenomik",
+      "institution": "Stockholm University",
+      "location": "Stockholm",
+      "country": "sweden",
+      "inst_type": "university",
+      "url": "https://su.varbi.com/en/what:job/jobID:999571/",
+      "deadline": "Fri, 11 Dec 2026 00:00:00 +0100",
+      "type": "postdoc",
+      "description": "Zoologiska institutionen är en av institutionerna vid Naturvetenskapliga fakulteten vid Stockholms universitet och har cirka 50 anställda och 40 doktorander. Zoologiska institutionen är en vital och internationell miljö för forskning och utbildning. Framstående forskning bedrivs inom en rad olika ämnen, inklusive beteende, bevarande, ekologi, evolution och genomik. Anställningen är placerad vid Centrum för paleogenetik (CPG), ett forskningscentrum med världsledande faciliteter och expertis för att generera och analysera förhistoriska DNA-data. CPG består av sju forskningsgrupper och cirka 45 doktorander, postdoktorer och anställda, och finansieras gemensamt av Naturhistoriska riksmuseet samt",
+      "source": "su.se",
+      "aggregator": false,
+      "stats_highlight": false,
+      "relevant": true,
+      "relevance_score": 1,
+      "fetched_at": "2026-12-11T22:58:33.617819+00:00"
     },
     {
       "id": "304f998d8cb35317",
@@ -76,7 +112,7 @@
       "stats_highlight": true,
       "relevant": true,
       "relevance_score": 10,
-      "fetched_at": "2026-12-10T22:01:29.164440+00:00"
+      "fetched_at": "2026-12-11T22:58:01.949347+00:00"
     },
     {
       "id": "82db7c2b26241eba",
@@ -94,25 +130,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-10T22:01:37.068188+00:00"
-    },
-    {
-      "id": "3a4fa48bf5673ca8",
-      "title": "Projektassistent i limnologi",
-      "institution": "Uppsala University",
-      "location": "Uppsala",
-      "country": "sweden",
-      "inst_type": "university",
-      "url": "https://uu.varbi.com/en/what:job/jobID:997203/",
-      "deadline": "Thu, 10 Dec 2026 00:00:00 +0100",
-      "type": "unknown",
-      "description": "Institutionen för ekologi och genetik är en internationell miljö med personal och studenter från hela världen. Vår forskning omfattar allt från evolutionär ekologi och genetik till studier av ekosystem. Se vidare www.ieg.uu.se. Erkenlaboratoriet är en fältstation som grundades på 1940-talet för forskare och studenter vid Uppsala universitet som studerar limnologi (läran om inlandsvatten). Fältstationen har idag ett omfattande miljöövervakningsprogram och tar emot forskare från hela världen inom olika områden av naturvetenskap. Cirka nio personer arbetar för närvarande vid stationen. Fältstationen har ett ackrediterat laboratorium för analys av vatten- och sedimentprover samt enkla gästboende",
-      "source": "uu.se",
-      "aggregator": false,
-      "stats_highlight": false,
-      "relevant": true,
-      "relevance_score": 1,
-      "fetched_at": "2026-12-10T22:02:01.347366+00:00"
+      "fetched_at": "2026-12-11T22:58:10.023052+00:00"
     }
   ]
 }
