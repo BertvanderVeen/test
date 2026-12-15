@@ -1,29 +1,11 @@
 {
-  "last_updated": "2026-12-13T20:58:18.462415+00:00",
+  "last_updated": "2026-12-15T00:41:39.458680+00:00",
   "stats": {
-    "total": 5,
-    "permanent": 1,
+    "total": 4,
+    "permanent": 0,
     "postdoc": 2
   },
   "jobs": [
-    {
-      "id": "4a3b07373bcd8981",
-      "title": "1109/1110 Forsker innen Bentisk økologi med maskinsyn (KI)",
-      "institution": "",
-      "location": "Norway",
-      "country": "norway",
-      "inst_type": "institute",
-      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/312133",
-      "deadline": null,
-      "type": "permanent",
-      "description": "Havforskningsinstituttet 1109/1110 Forsker innen Bentisk økologi med maskinsyn (KI) Havforskningsinstituttet (HI) har ledig en fast stilling som forsker innen bentisk økologi med sterk kompetans innen bildeanalyse ved bruk ... His Heltid 13.12.2026",
-      "source": "jobbnorge.no",
-      "aggregator": false,
-      "stats_highlight": false,
-      "relevant": true,
-      "relevance_score": 1,
-      "fetched_at": "2026-12-13T20:59:37.021543+00:00"
-    },
     {
       "id": "1195ac1ecc4f9db4",
       "title": "Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking",
@@ -40,7 +22,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-13T20:58:42.618304+00:00"
+      "fetched_at": "2026-12-15T00:42:02.130281+00:00"
     },
     {
       "id": "6363653b13f3d800",
@@ -58,7 +40,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-13T20:59:56.139293+00:00"
+      "fetched_at": "2026-12-15T00:43:29.055674+00:00"
     },
     {
       "id": "304f998d8cb35317",
@@ -76,7 +58,7 @@
       "stats_highlight": true,
       "relevant": true,
       "relevance_score": 10,
-      "fetched_at": "2026-12-13T20:59:56.139047+00:00"
+      "fetched_at": "2026-12-15T00:43:29.055352+00:00"
     },
     {
       "id": "82db7c2b26241eba",
@@ -94,7 +76,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-13T21:00:05.615834+00:00"
+      "fetched_at": "2026-12-15T00:43:37.430725+00:00"
     }
   ]
 }
