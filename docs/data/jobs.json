@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-17T12:28:26.715822+00:00",
+  "last_updated": "2026-12-18T12:03:07.299023+00:00",
   "stats": {
-    "total": 5,
+    "total": 4,
     "permanent": 0,
     "postdoc": 2
   },
@@ -22,7 +22,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-17T12:28:51.146978+00:00"
+      "fetched_at": "2026-12-18T12:03:29.611933+00:00"
     },
     {
       "id": "6363653b13f3d800",
@@ -40,7 +40,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-17T12:30:20.281946+00:00"
+      "fetched_at": "2026-12-18T12:04:56.548582+00:00"
     },
     {
       "id": "304f998d8cb35317",
@@ -58,7 +58,7 @@
       "stats_highlight": true,
       "relevant": true,
       "relevance_score": 10,
-      "fetched_at": "2026-12-17T12:30:20.281752+00:00"
+      "fetched_at": "2026-12-18T12:04:56.548342+00:00"
     },
     {
       "id": "82db7c2b26241eba",
@@ -76,25 +76,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-17T12:30:29.477586+00:00"
-    },
-    {
-      "id": "79e8436e2573e635",
-      "title": "Forskare - kartläggning av bakterie-virus interaktioner i människans mikrobiota",
-      "institution": "Uppsala University",
-      "location": "Uppsala",
-      "country": "sweden",
-      "inst_type": "university",
-      "url": "https://uu.varbi.com/en/what:job/jobID:1002157/",
-      "deadline": "Thu, 17 Dec 2026 00:00:00 +0100",
-      "type": "unknown",
-      "description": "Institutionen för medicinsk biokemi och mikrobiologi (IMBIM) vid Uppsala universitet utgör en bred internationell miljö för forskning och undervisning. Vid IMBIM bedrivs grundforskning inom biokemi, cell- och molekylärbiologi, tumörbiologi, jämförande genetik, funktionell genomik, immunologi, bakteriologi, och virologi. Institutionens forskning är huvudsakligen grundläggande, men har i sin tillämpning tydlig koppling och betydelse för hälsa och sjukdom hos såväl djur som människor. En närmare beskrivning finns på Forskning – Institutionen för medicinsk biokemi och mikrobiologi – Uppsala universitet. Projektbeskrivning Labbet för humant molekylär ekologi, på IMBIM, Uppsala Universitet och Sci",
-      "source": "uu.se",
-      "aggregator": false,
-      "stats_highlight": false,
-      "relevant": true,
-      "relevance_score": 1,
-      "fetched_at": "2026-12-17T12:30:57.188188+00:00"
+      "fetched_at": "2026-12-18T12:05:05.181757+00:00"
     }
   ]
 }
