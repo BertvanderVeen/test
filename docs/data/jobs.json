@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-19T11:32:51.343942+00:00",
+  "last_updated": "2026-12-20T11:42:29.219607+00:00",
   "stats": {
-    "total": 4,
+    "total": 2,
     "permanent": 0,
-    "postdoc": 2
+    "postdoc": 1
   },
   "jobs": [
     {
@@ -22,43 +22,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-19T11:33:14.326411+00:00"
-    },
-    {
-      "id": "6363653b13f3d800",
-      "title": "Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking",
-      "institution": "University of Oslo",
-      "location": "Oslo",
-      "country": "norway",
-      "inst_type": "university",
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/312463/postdoctoral-research-fellow-position-in-digital-dependencies-and-ecological-thinking",
-      "deadline": "January 22, 2027",
-      "type": "postdoc",
-      "description": "Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking Dec. 1, 2026 Department: Department of Informatics Faculty: The Faculty of Mathematics and Natural Sciences Languages: English Deadline: Friday, January 22, 2027",
-      "source": "uio.no",
-      "aggregator": false,
-      "stats_highlight": false,
-      "relevant": true,
-      "relevance_score": 1,
-      "fetched_at": "2026-12-19T11:34:42.914613+00:00"
-    },
-    {
-      "id": "304f998d8cb35317",
-      "title": "Researcher in Biostatistics",
-      "institution": "University of Oslo",
-      "location": "Oslo",
-      "country": "norway",
-      "inst_type": "university",
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/309589/researcher-in-biostatistics",
-      "deadline": "December 29, 2026",
-      "type": "unknown",
-      "description": "Researcher in Biostatistics Dec. 8, 2026 Department: Institute of Basic Medical Sciences Faculty: Faculty of Medicine Languages: English Deadline: Tuesday, December 29, 2026",
-      "source": "uio.no",
-      "aggregator": false,
-      "stats_highlight": true,
-      "relevant": true,
-      "relevance_score": 10,
-      "fetched_at": "2026-12-19T11:34:42.914465+00:00"
+      "fetched_at": "2026-12-20T11:42:53.651536+00:00"
     },
     {
       "id": "82db7c2b26241eba",
@@ -76,7 +40,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-19T11:34:51.232419+00:00"
+      "fetched_at": "2026-12-20T11:44:30.753716+00:00"
     }
   ]
 }
