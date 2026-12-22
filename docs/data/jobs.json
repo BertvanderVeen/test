@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-21T14:22:52.339799+00:00",
+  "last_updated": "2026-12-22T13:34:03.441784+00:00",
   "stats": {
-    "total": 4,
+    "total": 3,
     "permanent": 0,
-    "postdoc": 2
+    "postdoc": 1
   },
   "jobs": [
     {
@@ -22,43 +22,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-21T14:23:14.899017+00:00"
-    },
-    {
-      "id": "6363653b13f3d800",
-      "title": "Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking",
-      "institution": "University of Oslo",
-      "location": "Oslo",
-      "country": "norway",
-      "inst_type": "university",
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/312463/postdoctoral-research-fellow-position-in-digital-dependencies-and-ecological-thinking",
-      "deadline": "January 22, 2027",
-      "type": "postdoc",
-      "description": "Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking Dec. 1, 2026 Department: Department of Informatics Faculty: The Faculty of Mathematics and Natural Sciences Languages: English Deadline: Friday, January 22, 2027",
-      "source": "uio.no",
-      "aggregator": false,
-      "stats_highlight": false,
-      "relevant": true,
-      "relevance_score": 1,
-      "fetched_at": "2026-12-21T14:24:41.789506+00:00"
-    },
-    {
-      "id": "304f998d8cb35317",
-      "title": "Researcher in Biostatistics",
-      "institution": "University of Oslo",
-      "location": "Oslo",
-      "country": "norway",
-      "inst_type": "university",
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/309589/researcher-in-biostatistics",
-      "deadline": "December 29, 2026",
-      "type": "unknown",
-      "description": "Researcher in Biostatistics Dec. 8, 2026 Department: Institute of Basic Medical Sciences Faculty: Faculty of Medicine Languages: English Deadline: Tuesday, December 29, 2026",
-      "source": "uio.no",
-      "aggregator": false,
-      "stats_highlight": true,
-      "relevant": true,
-      "relevance_score": 10,
-      "fetched_at": "2026-12-21T14:24:41.789195+00:00"
+      "fetched_at": "2026-12-22T13:34:27.797077+00:00"
     },
     {
       "id": "82db7c2b26241eba",
@@ -76,7 +40,25 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-21T14:24:49.828879+00:00"
+      "fetched_at": "2026-12-22T13:36:04.585332+00:00"
+    },
+    {
+      "id": "b9a03df6f7eaf2c1",
+      "title": "Projektassistent i Logopedi",
+      "institution": "Umeå University",
+      "location": "Umeå",
+      "country": "sweden",
+      "inst_type": "university",
+      "url": "https://umu.varbi.com/en/what:job/jobID:1004441/",
+      "deadline": "Tue, 22 Dec 2026 00:00:00 +0100",
+      "type": "unknown",
+      "description": "Vid Institutionen för klinisk vetenskap bedrivs forskning och utbildning inom Barn- och ungdomspsykiatri, Logopedi, Neurovetenskaper, Obstetrik och gynekologi, Oftalmiatrik, Pediatrik, Professionell utveckling, Psykiatri och Öron-, näs-, och halssjukdomar. Vi söker en projektassistent inom ämnet Logopedi. Primärt avser tjänsten arbete inom projekt om förekomst och effekt av behandling vid dysfagi efter stroke. Datainsamling och databearbetning inom andra projekt samt arbetsuppgifter kopplade till ämnet logopedi kan också förekomma. Anställningen avser 11,5 månad med omfattningen 100%. Beskrivning av arbetsuppgifter Arbetet innefattar bedömning och uppföljning av sväljförmåga och relaterade u",
+      "source": "umu.se",
+      "aggregator": false,
+      "stats_highlight": false,
+      "relevant": true,
+      "relevance_score": 1,
+      "fetched_at": "2026-12-22T13:36:37.744751+00:00"
     }
   ]
 }
