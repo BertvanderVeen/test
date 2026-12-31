@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-30T13:43:51.757203+00:00",
+  "last_updated": "2026-12-31T13:57:08.717317+00:00",
   "stats": {
-    "total": 3,
+    "total": 4,
     "permanent": 0,
     "postdoc": 2
   },
@@ -22,7 +22,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-30T13:44:14.500452+00:00"
+      "fetched_at": "2026-12-31T13:57:32.285625+00:00"
     },
     {
       "id": "6363653b13f3d800",
@@ -40,7 +40,25 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-30T13:45:42.191637+00:00"
+      "fetched_at": "2026-12-31T13:58:59.954672+00:00"
+    },
+    {
+      "id": "4a72fa1a292950c6",
+      "title": "Tenure-track Faculty Positions in Theoretical and Computational Physics",
+      "institution": "",
+      "location": "Norway",
+      "country": "norway",
+      "inst_type": "institute",
+      "url": "https://www.nature.com/naturecareers/job/12868099/tenure-track-faculty-positions-in-theoretical-and-computational-physics/?LinkSource=PremiumListing",
+      "deadline": null,
+      "type": "unknown",
+      "description": "Tenure-track Faculty Positions in Theoretical and Computational Physics Hong Kong (HK) tenure-track, monthly salary + medical and dental benefits, annual leave and housing benefits Department of Physics, The Hong Kong University of Science & Technology (HKUST) theoretical and computational physics, statistical physics (including AI related physics) and large-scale simulation of quantum many-body s",
+      "source": "nature.com/naturecareers",
+      "aggregator": false,
+      "stats_highlight": true,
+      "relevant": true,
+      "relevance_score": 5,
+      "fetched_at": "2026-12-31T13:59:30.649237+00:00"
     },
     {
       "id": "82db7c2b26241eba",
@@ -58,7 +76,7 @@
       "stats_highlight": false,
       "relevant": true,
       "relevance_score": 1,
-      "fetched_at": "2026-12-30T13:45:51.668300+00:00"
+      "fetched_at": "2026-12-31T13:59:09.141407+00:00"
     }
   ]
 }
